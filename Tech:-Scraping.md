@@ -73,8 +73,6 @@ Scraping course data for multiple terms can take quite a bit of time. Caching sc
 
 In order to speed up scraper-related dev work we can specify custom scraping filters so that we only fetch data for a subset of the total courses for the given terms. Filters are specified in `scrapers/filters.ts` in the following format:
 
-<!-- tabs:start -->
-
 #### **Example**
 
 ```js
@@ -96,8 +94,6 @@ const filters = {
   truncate: boolean,
 };
 ```
-
-<!-- tabs:end -->
 
 The custom scrape will only scrape courses that fulfill **all** filters, so the above can be read as: "Scrape all courses from all campuses that have subject "CS" or "MATH" AND have a course number 3000 or higher. Clear out my local database before inserting the custom scrape data."
 
