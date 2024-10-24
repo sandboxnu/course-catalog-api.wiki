@@ -1,4 +1,3 @@
-# Cache Setup
 ?> **Note:** If you're currently on the Northeastern `NUWave` wifi, you can skip this step during setup. However, we highly recommend reading this page!
 
 ## What's a cache?
