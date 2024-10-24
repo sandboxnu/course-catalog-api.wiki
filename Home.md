@@ -1,7 +1,3 @@
-Welcome to the SearchNEU documentation!
-
-## Overview
-
 **"SearchNEU"**, as a complete application, exists in two parts:
 
 - Backend: The backend is our API server, which does all of the heavy lifting. This stores all of the course data - names, IDs, sections, descriptions, etc. It also handles notifications. The user can interact with this data using the frontend.
