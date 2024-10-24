@@ -14,8 +14,8 @@ flowchart TD
   dump --> DONE
   DONE["Inserts the courses into Elasticsearch, which allows for easy & efficient searching"]
 ```
-
-#### **In depth**
+<details>
+<summary>In depth diagram</summary>
 
 ```mermaid
 flowchart TD
@@ -65,6 +65,7 @@ flowchart TD
     dumpProcessor --> ES["Index data from Postgres into Elasticsearch, which allows for easy searching"]
     ES --> DONE["When users search on the website, the searching is handled by Elasticsearch"]
 ```
+</details>
 
 ## Custom Scraping
 
